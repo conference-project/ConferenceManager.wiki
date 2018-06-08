@@ -8,5 +8,3 @@ Dokumenty RUP:
   * [[SAD|SAD]]
   * [[Plan Testów|Plan Testów]]
   * [[Manual|Manual]]
-
-© Grupa 3.
