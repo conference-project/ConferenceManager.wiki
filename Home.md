@@ -1,10 +1,10 @@
 # Temat projektu: Konferencja
 
-https://github.com/annanke
+Autorzy:
 
-https://github.com/tskora
-
-https://github.com/olawar
+* https://github.com/annanke
+* https://github.com/tskora
+* https://github.com/olawar
 
 Dokumenty RUP:
   * [[Wizja|Wizja]]
