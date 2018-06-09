@@ -2,9 +2,9 @@
 
 Autorzy:
 
-* https://github.com/annanke
-* https://github.com/tskora
-* https://github.com/olawar
+* [annanke](https://github.com/annanke)
+* [tskora](https://github.com/tskora)
+* [olawar](https://github.com/olawar)
 
 Dokumenty RUP:
   * [[Wizja|Wizja]]
