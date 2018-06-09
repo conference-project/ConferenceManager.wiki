@@ -1,7 +1,7 @@
 # Manual
 
 Funkcjonalny Opis Portalu „System Obsługi Konferencji”
- 
+
 1. Poszczególne elementy portalu będą służyły dla różnych użytkowników.
 
 Definicje użytkowników:
@@ -11,12 +11,14 @@ Definicje użytkowników:
 * Recenzent – osoba, która sprawdza i ocenia artykuły.
  
 2. Główna strona portalu: System Obsługi Konferencji  dla niezalogowanego użytkownika posiada trzy zakładki:
+
 * O konferencji ,
 * Rejestracja,
 * Logowanie dla edytorów.
 Klikając poszczególne zakładki zostajemy przekierowani do konkretnej zakładki.
  
 2.1 Zakładka „O konferencji” :
+
 * klikając napis „O konferencji” nastąpi przekierowanie do zakładki,
 * zakładka informuje o rodzaju konferencji,
 * klikając  przycisk „Rejestracja”  w zakładce „O konferencji” nastąpi przekierowanie do zakładki „Rejestracja” (patrz pkt 2.2.).
