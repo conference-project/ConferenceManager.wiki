@@ -6,7 +6,7 @@ Celem niniejszego dokumentu jest ogólne nakreślenie i scharakteryzowanie wymag
 ### 1.1. Słownik
 
 | Pojęcie       | Definicja     |
-| ------------- |:-------------:|
+| :-------------: |:-------------:|
 | **Organizator**      | osoba (lub firma) odpowiedzialna bezpośrednio za konferencję-aligned |
 | **Edytor**      | osoba przydzielająca artykuły do recenzji      |
 | **Recenzent** | osoba dokonująca recenzji artykułów wysłanych na konferencję      |
