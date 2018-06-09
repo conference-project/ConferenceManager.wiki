@@ -1,4 +1,4 @@
-===== Manual =====
+# Manual
 
 Funkcjonalny Opis Portalu „System Obsługi Konferencji”
  
