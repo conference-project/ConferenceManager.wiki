@@ -12,5 +12,4 @@ Dokumenty RUP:
   * [[SDP|SDP]]
   * [[Specyfikacja Wymagań|Specyfikacja Wymagań]]
   * [[SAD|SAD]]
-  * [[Plan Testów|Plan Testów]]
   * [[Manual|Manual]]
