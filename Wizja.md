@@ -4,16 +4,16 @@
 Celem niniejszego dokumentu jest ogólne nakreślenie i scharakteryzowanie wymagań stawianych systemowi ze względu na jego przeznaczenie i sposób użycia, a także określenie najważniejszych założeń jego realizacji. Wszelkie decyzje implementacyjne nie są tu podejmowane i opisane zostaną w następnych dokumentach.
 
 ### 1.1. Słownik
-^   **Pojęcie**   ^   Definicja .  ^
-|   **Organizator**   |   osoba (lub firma) odpowiedzialna bezpośrednio za konferencję   |
-|   **Edytor**   |   osoba przydzielająca artykuły do recenzji   |
-|   **Recenzent**  |   osoba dokonująca recenzji artykułów wysłanych na konferencję   |
-|   **Autor**   |   osoba zgłaszająca artykuł na konferencję   |
-|   **Uczestnik**   |   osoba zgłaszająca udział w konferencji (bez zgłaszania artykułu)   |
-|   **Użytkownik**   |   każda osoba (aktor) korzystająca z portalu obsługującego konferencję   |
-|   **Artykuł**   |   opis zagadnienie prezentowanego przez autora, przesyłany do oceny recenzentowi w postaci pliku pdf |
 
-
+| Pojęcie       | Definicja     |
+| ------------- |:-------------:|
+| **Organizator**      | osoba (lub firma) odpowiedzialna bezpośrednio za konferencję-aligned |
+| **Edytor**      | osoba przydzielająca artykuły do recenzji      |
+| **Recenzent** | osoba dokonująca recenzji artykułów wysłanych na konferencję      |
+| **Autor** | osoba zgłaszająca artykuł na konferencję      |
+| **Uczestnik** | osoba zgłaszająca udział w konferencji (równieżbez zgłaszania artykułu)      |
+| **Użytkownik** | każda osoba (aktor) korzystająca z portalu obsługującego konferencję      |
+| **Artykuł** | opis zagadnienie prezentowanego przez autora, przesyłany do oceny recenzentowi w postaci pliku pdf      |
 
 ## 2. Opis problemu
 Stworzenie aplikacji wspomagającej organizację konferencji naukowej.
@@ -55,11 +55,13 @@ Stworzenie aplikacji pomagającej w organizacji i zarządzaniu konferencją.
 Uczestników konferencji:
   * zgłoszenie pracy na konferencję  **(M)**
   * możliwość uaktualnienia pracy po recenzji **(S)**
-Formularz (definiowany przez organizatora) dla recenzentów
+
+Formularz (definiowany przez organizatora) dla recenzentów:
   * Recenzenci otrzymują do sprawdzenia artykuł zgodne z ich kwalifikacjami
   * Recenzent wypełnia formularz recenzji dla danego artykułu **(M)**
   * Recenzent może odmówić recenzji artykułu **(M)**
   * Recenzent ma określony czas na sprawdzenia artykułu, gdy czas dobiega końca aplikacja wysyła powiadomienie mailem.**(C)**
+
 Organizator:
   * Dodaje maile uczestników własnoręcznie **(M)**, z pliku CSV **(C)** lub dodawane są automatycznie przy rejestracji uczestników **(C)**.
   * Rozsyła maile do autorów i recenzentów **(M)**
@@ -67,10 +69,13 @@ Organizator:
     * Wyborem hotelu **(M)**
     * Wymaganiami co do posiłków **(M)**
     * Imprezami dodatkowymi **(M)**
+
 Edytor:
   * Wysyła zaproszenia do recenzentów **(M)**
-Gdy artykuł jest zaakceptowany autor kończy wypełniać formularz rejestracji **(M)**. \\
-Aplikacja ma możliwość wydruku wypełnionego formularza **(W)**.
+
+Inne:
+* Gdy artykuł jest zaakceptowany autor kończy wypełniać formularz rejestracji **(M)**.
+* Aplikacja ma możliwość wydruku wypełnionego formularza **(W)**.
 
 ## 6. Wymagania jakościowe
   * Przejrzysty i prosty interface
