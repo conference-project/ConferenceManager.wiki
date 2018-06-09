@@ -50,7 +50,8 @@ Stworzenie aplikacji pomagającej w organizacji i zarządzaniu konferencją.
 
 ## 5. Wymagania funkcjonalne i ich priorytety
 
-**Priorytet: MoSCoW (Must, Should, Could, Won’t)**\\ \\
+**Priorytet: MoSCoW (Must, Should, Could, Won’t)**
+
 Uczestników konferencji:
   * zgłoszenie pracy na konferencję  **(M)**
   * możliwość uaktualnienia pracy po recenzji **(S)**
