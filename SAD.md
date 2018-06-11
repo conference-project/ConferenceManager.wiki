@@ -18,8 +18,6 @@ Dostęp do bazy zrealizowany jest poprzez pojedynczą instancję obiektu klasy D
 
 Sytem do zarządzania konferencją ConferenceMenager jest aplikacją webowa opartą o klasycznej architekturze z modelem warstwowym.
 
-![sad-2](https://jagular.iisg.agh.edu.pl/~olekb/mpp/lib/exe/fetch.php?cache=&w=469&h=547&tok=3a2c3d&media=doc_gr3:bez_tytulu.png)
-
 Warstwa prezentacji została zrealizowana za pomocą html-a (generowanego z wykorzystaniem Thymeleaf) z zastosowaniem klasycznego modelu pełnego przeładowania strony. Każda akcja użytkownika wymagająca komunikacji przeglądarki z serwerem powoduje przesłanie z serwera www kompletnego kodu html całej strony. Jest to proste rozwiązanie zapewniające niezawodność i wymagające mniejszych nakładów pracy, co przekłada się na możliwość terminowego dostarczenia gotowego produktu. Wybór takiego modelu prezentacji widoku podyktowany był posiadaniem przez zespół kompetencji w tym zakresie.
 
 ## 3. Model logiczny
@@ -75,5 +73,10 @@ powiązane.
 ![sad-3](https://jagular.iisg.agh.edu.pl/~olekb/mpp/lib/exe/fetch.php?cache=&w=900&h=380&tok=74bbb0&media=doc_gr3:cd.png)
   
 ## 5. Model wdrożenia
+Do uruchomienia aplikacji wymagane jest następujące oprogramowanie:
+- System operacyjny: Windows albo Linux
+- Java 1.8 
 
-Skompilowana aplikacja gotowa do uruchomienia na maszynie wirtualnej Javy nie wymaga dodatkowej instalacji, poza środowiskiem uruchomieniowym (min. JRE1.8) oraz połączeniem z bazą danych. Wdrożenie ograniczone zostanie do przeszkolenia użytkowników z możliwości systemu.
+Skompilowana aplikacja, gotowa do uruchomienia na maszynie wirtualnej Javy, nie wymaga dodatkowej instalacji, poza środowiskiem uruchomieniowym (min. JRE1.8) oraz połączeniem z bazą danych. Użycie ograniczone jest do zapisanych w licencji ilości maszyn, na których klient może korzystać z dostarczonego oprogramowania.
+  
+Wdrożenie ograniczone zostanie do przeszkolenia użytkowników z możliwości systemu.
