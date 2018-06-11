@@ -24,6 +24,8 @@ Organizacja konferencji jest złożonym procesem, który wymaga szeregu logiczni
 Problem wynika z dużej liczby zależności między uczestnikami, edytorami i recenzentami. Bez harmonizacji procesów zorganizowanie konferencji na większą skalę staje się bardzo trudnym logistycznie przedsięwzięciem.
 ### 2.3. Rozwiązanie
 Stworzenie aplikacji pomagającej w organizacji i zarządzaniu konferencją.
+Do klienta zostanie dostarczona skompilowana wersja aplikacji, którą można uruchamiać na serwerach Windowsowych lub linuksowych z zainstalowanym środowiskiem uruchomieniowym Javy (min. JRE1.8). Szczegółowe wymagania zawarte są w punkcie 5 dokumentu [SAD](https://github.com/conference-project/ConferenceManager/wiki/SAD).
+
 ## 3. Opis użytkownika i zewnętrznych podsystemów
 
   * **Uczestnik** - zakłada konto w systemie, wypełnia formularz konferencji.
