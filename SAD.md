@@ -77,6 +77,8 @@ Do uruchomienia aplikacji wymagane jest następujące oprogramowanie:
 - System operacyjny: Windows albo Linux
 - Java 1.8 
 
-Skompilowana aplikacja, gotowa do uruchomienia na maszynie wirtualnej Javy, nie wymaga dodatkowej instalacji, poza środowiskiem uruchomieniowym (min. JRE1.8) oraz połączeniem z bazą danych. Użycie ograniczone jest do zapisanych w licencji ilości maszyn, na których klient może korzystać z dostarczonego oprogramowania.
+Po stronie klienta do obsługi aplikacji wymagana jest przeglądarka internetowa: Chrome, Edge, Firefox lub Safari.
+
+Skompilowana aplikacja, gotowa do uruchomienia na maszynie wirtualnej Javy wymaga środowiska uruchomieniowego (min. JRE1.8) oraz połączenia z bazą danych (obecnie SQLite). Użycie ograniczone jest do zapisanych w licencji ilości maszyn, na których klient może korzystać z dostarczonego oprogramowania oraz czasu trwania wydarzenia, na potrzeby którego została przygotowana aplikacja. Wszelkie modyfikacje i przedłużenie licencji pozostają obszarem do dalszych negocjacji.
   
 Wdrożenie ograniczone zostanie do przeszkolenia użytkowników z możliwości systemu.
