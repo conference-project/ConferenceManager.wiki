@@ -35,7 +35,10 @@ Celem niniejszego dokumentu jest wyznaczenie ról poszczególnych uczestników p
 |1| 3.1-3.2| 11.03. - 6.04.2018|Określenie zakresu prac i wymagań klienta| Dokumentacja: specyfikacja |
 |2|3.3|7.04. - 18.04.2018 | Usystematyzowanie use-case'ów| Makiety |
 |3|3.4-3.5|19.04-04.05.2018| Przygotowanie bazowego środowiska aplikacji do dalszego rozwoju| System w wersji szkieletowej |
-|4|3.6- |04.05-12.05|Rozszerzenie funkcjonalności aplikacji do poziomu MVP, aktualizacja i uzupełnienie dokumentacji, testy| System + dokumentacja |
+|4|3.6-3.7 |04.05-12.05|Rozszerzenie funkcjonalności aplikacji do poziomu MVP, aktualizacja i uzupełnienie dokumentacji, testy| System + dokumentacja |
+|5|3.8||Dodanie bazy recenzentów, możliwości ich wyboru z listy przez audytora i wysyłania powiadomień e-mail z systemu, aktualizacja i uzupełnienie dokumentacji, testy| System + dokumentacja |
+|6|3.9-4.1||Dodanie możliwości tworzenia profili użytkowników typu edytor,recenzent i uczestnik oraz zarządzania nimi z poziomu przeglądarki, aktualizacja i uzupełnienie dokumentacji, testy| System + dokumentacja |
+|7|4.2||Dodanie kreatora konferencji, pozawalającego na samodzielną modyfikację aplikacji przez klienta na potrzeby kolejnych wydarzeń z użyciem przeglądarki, aktualizacja i uzupełnienie dokumentacji, testy| System + dokumentacja |
 
 
 ### 3.1. Iteracja
@@ -65,6 +68,26 @@ Rozszerzenie systemu o stronę główną i stronę oceny dla recenzenta. Dodanie
 ### 3.7. Iteracja
 
 Obsługa dodawania i pobierania plików PDF, rozszerzenie funkcjonalności oceny dla recenzenta.
+
+### 3.8. Iteracja
+
+Dodanie bazy recenzentów, możliwości zarządzania nią i automatycznego wysyłania powiadomień o artykule do recencji przez edytora.
+
+### 3.9. Iteracja
+
+Dodanie możliwości tworzenia profilu edytora, logowania i wprowadzania modyfikacji.
+
+### 4.0. Iteracja
+
+Dodanie możliwości tworzenia profilu uczestnika, logowania i wprowadzania modyfikacji.
+
+### 4.1. Iteracja
+
+Dodanie możliwości tworzenia profilu recenzenta, logowania i wprowadzania modyfikacji oraz wybierania zakresu tematycznego.
+
+### 4.2. Iteracja
+
+Dodanie kreatora konferencji, gdzie z pomocą formularza właściciel licencji będzie mógł stworzyć / modyfikować kolejne wydarzenia.
 
 ## 4. Plan testów
 
