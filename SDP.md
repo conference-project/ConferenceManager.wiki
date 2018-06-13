@@ -37,7 +37,7 @@ Celem niniejszego dokumentu jest wyznaczenie ról poszczególnych uczestników p
 |3|3.4-3.5|19.04-04.05.2018| Przygotowanie bazowego środowiska aplikacji do dalszego rozwoju| System w wersji szkieletowej |
 |4|3.6-3.7 |04.05-12.05|Rozszerzenie funkcjonalności aplikacji do poziomu MVP, aktualizacja i uzupełnienie dokumentacji, testy| System + dokumentacja |
 |5|3.8||Dodanie bazy recenzentów, możliwości ich wyboru z listy przez audytora i wysyłania powiadomień e-mail z systemu, aktualizacja i uzupełnienie dokumentacji, testy| System + dokumentacja |
-|6|3.9-4.1||Dodanie możliwości tworzenia profili użytkowników typu edytor,recenzent i uczestnik oraz zarządzania nimi z poziomu przeglądarki, aktualizacja i uzupełnienie dokumentacji, testy| System + dokumentacja |
+|6|3.9-4.1||Dodanie możliwości tworzenia profili użytkowników typu edytor, recenzent i uczestnik oraz zarządzania nimi z poziomu przeglądarki, aktualizacja i uzupełnienie dokumentacji, testy| System + dokumentacja |
 |7|4.2||Dodanie kreatora konferencji, pozawalającego na samodzielną modyfikację aplikacji przez klienta na potrzeby kolejnych wydarzeń z użyciem przeglądarki, aktualizacja i uzupełnienie dokumentacji, testy| System + dokumentacja |
 
 
