@@ -36,7 +36,7 @@ Celem niniejszego dokumentu jest wyznaczenie ról poszczególnych uczestników p
 |2|3.3|7.04. - 18.04.2018 | Usystematyzowanie use-case'ów| Makiety |
 |3|3.4-3.5|19.04-04.05.2018| Przygotowanie bazowego środowiska aplikacji do dalszego rozwoju| System w wersji szkieletowej |
 |4|3.6-3.7 |04.05-12.05|Rozszerzenie funkcjonalności aplikacji do poziomu MVP, aktualizacja i uzupełnienie dokumentacji, testy| System + dokumentacja |
-|5|3.8||Dodanie bazy recenzentów, możliwości ich wyboru z listy przez audytora i wysyłania powiadomień e-mail z systemu, aktualizacja i uzupełnienie dokumentacji, testy| System + dokumentacja |
+|5|3.8||Dodanie bazy recenzentów, możliwości ich wyboru z listy przez edytora i wysyłania powiadomień e-mail z systemu, aktualizacja i uzupełnienie dokumentacji, testy| System + dokumentacja |
 |6|3.9-4.1||Dodanie możliwości tworzenia profili użytkowników typu edytor, recenzent i uczestnik oraz zarządzania nimi z poziomu przeglądarki, aktualizacja i uzupełnienie dokumentacji, testy| System + dokumentacja |
 |7|4.2||Dodanie kreatora konferencji, pozawalającego na samodzielną modyfikację aplikacji przez klienta na potrzeby kolejnych wydarzeń z użyciem przeglądarki, aktualizacja i uzupełnienie dokumentacji, testy| System + dokumentacja |
 
@@ -71,7 +71,7 @@ Obsługa dodawania i pobierania plików PDF, rozszerzenie funkcjonalności oceny
 
 ### 3.8. Iteracja
 
-Dodanie bazy recenzentów, możliwości zarządzania nią i automatycznego wysyłania powiadomień o artykule do recencji przez edytora.
+Dodanie bazy recenzentów, możliwości zarządzania nią i automatycznego wysyłania powiadomień o artykule do recenzji przez edytora. Dodanie opcji importu danych recenzentów z pliku .csv.
 
 ### 3.9. Iteracja
 
@@ -83,7 +83,7 @@ Dodanie możliwości tworzenia profilu uczestnika, logowania i wprowadzania mody
 
 ### 4.1. Iteracja
 
-Dodanie możliwości tworzenia profilu recenzenta, logowania i wprowadzania modyfikacji oraz wybierania zakresu tematycznego.
+Dodanie możliwości tworzenia profilu recenzenta, logowania i wprowadzania modyfikacji oraz wybierania zakresu tematycznego. Dodanie opcji wysyłania automatycznych powiadomień do recenzentów o zbliżającym się terminie oceny artykułów.
 
 ### 4.2. Iteracja
 
@@ -93,7 +93,7 @@ Dodanie kreatora konferencji, gdzie z pomocą formularza właściciel licencji b
 
 ### 4.1 Wstęp
 
-Etap testowania w naszym projekcie ma na celu wykrycie i usunięcie błędów w aplikacji, oraz ocenić niezawodność oprogramowania , która zostanie przedstawiona na potrzeby wewnętrzne zespołu. Testy mają na celu zapewnienie niezbędnej funkcjonalności programu. Testy powinny być wykonywane zgodnie z procedurami. W sytuacji pojawienia się błędów w programie lub poprawnego zadziałania testowanego obiektu wszystkie występujące stany muszą zostać zapisane. Testy przeprowadzane są od początku powstania projektu, czyli od momentu powstawania pierwszych rozdziałów dokumentacji, powinny być one przeprowadzane zgodnie z przyjętym wcześniej harmonogramem. Stały nadzór i weryfikacja są wymagane w celu wczesnego wykrycia błędów i niepożądanych działań, które miałyby wpływ na końcowy efekt, jakim jest tworzony system, czyli powodzenie naszego przedsięwzięcia (projektu) w dużej mierze zależy od rzetelności przeprowadzonych testów oraz poprawek błędów, które dzięki tym testom zostały wykryte.
+Etap testowania w naszym projekcie ma na celu wykrycie i usunięcie błędów w aplikacji, oraz ocenić niezawodność oprogramowania, która zostanie przedstawiona na potrzeby wewnętrzne zespołu. Testy mają na celu zapewnienie niezbędnej funkcjonalności programu. Testy powinny być wykonywane zgodnie z procedurami. W sytuacji pojawienia się błędów w programie lub poprawnego zadziałania testowanego obiektu wszystkie występujące stany muszą zostać zapisane. Testy przeprowadzane są od początku powstania projektu, czyli od momentu powstawania pierwszych rozdziałów dokumentacji, powinny być one przeprowadzane zgodnie z przyjętym wcześniej harmonogramem. Stały nadzór i weryfikacja są wymagane w celu wczesnego wykrycia błędów i niepożądanych działań, które miałyby wpływ na końcowy efekt, jakim jest tworzony system, czyli powodzenie naszego przedsięwzięcia (projektu) w dużej mierze zależy od rzetelności przeprowadzonych testów oraz poprawek błędów, które dzięki tym testom zostały wykryte.
 
 Główne założenia procesu testowania, opierają się na wymaganiach funkcjonalnych oraz ich priorytetach (Must, Should, Could, Won’t). Wymagania podzielone zostały według użytkowników. Na tej podstawie zostaną stworzone scenariusze testowe zgodnie z metodologią behavior-driven development (BDD). Poniżej umieszczono wymagania funkcjonalne dla poszczególnych użytkowników: Uczestnik konferencji: zgłoszenie pracy na konferencję (M) możliwość uaktualnienia pracy po recenzji (S) Formularz (definiowany przez organizatora) dla recenzentów Recenzenci otrzymują do sprawdzenia artykuł zgodne z ich kwalifikacjami Recenzent wypełnia formularz recenzji dla danego artykułu (M) Recenzent może odmówić recenzji artykułu (M) Recenzent ma określony czas na sprawdzenia artykułu, gdy czas dobiega końca aplikacja wysyła powiadomienie mailem.(C)
 
@@ -114,11 +114,11 @@ W związku z jednorazowym dostarczaniem aplikacji do użytkownika i braku planó
 
 ### 4.4 Zakres i poziomy testów
 
-Testy eksploracyjne wykonywane są bez szczegółowych wytycznych zgodnie z założeniami opisanymi w dokumentacji natomiast testy funkcjonalne i akceptacyjne wykonywane są zgodnie ze scenariuszami testowymi , które są osobnym dokumentem dołączonym do planu testów.
+Testy eksploracyjne wykonywane są bez szczegółowych wytycznych zgodnie z założeniami opisanymi w dokumentacji natomiast testy funkcjonalne i akceptacyjne wykonywane są zgodnie ze scenariuszami testowymi, które są osobnym dokumentem dołączonym do planu testów.
 
 ### 4.4.1 Testy exploracyjne
 
-Testy eksploracyjne Pierwszym poziomem weryfikacji aplikacji są testy eksploracyjne. Nie podlegają one szczegółowej specyfikacji z założenia mają one się opierać głównie na intuicji testerów manualnych. Testy te mają być na bieżąco wykonywane wraz z dostarczaniem przez zespół developerski poszczególnych komponentów aplikacji. Funkcjonalności, moduły, które działają prawidłowo w trakcie wykonywania testów eksploracyjnych, pozwalają na późniejsze wykonanie test casów z nimi związanych i skupieniu się na elementach, które podczas testów wywołały błędy a tym samym zajęcia się nimi w pierwszej kolejności. Dzięki temu problematyczne elementy aplikacji powinny doprowadzić do aktualizacji scenariuszy testowych co ma poprawić ich skuteczność. Testy eksploracyjne są ograniczone czasem w harmonogramie , który nie może zostać przekroczony. Dopuszcza się odstępstwo od tej reguły tylko w przypadku błędów o najwyższym priorytecie i za zgodą project managera.
+Pierwszym poziomem weryfikacji aplikacji są testy eksploracyjne. Nie podlegają one szczegółowej specyfikacji z założenia mają one się opierać głównie na intuicji testerów manualnych. Testy te mają być na bieżąco wykonywane wraz z dostarczaniem przez zespół developerski poszczególnych komponentów aplikacji. Funkcjonalności, moduły, które działają prawidłowo w trakcie wykonywania testów eksploracyjnych, pozwalają na późniejsze wykonanie test casów z nimi związanych i skupieniu się na elementach, które podczas testów wywołały błędy a tym samym zajęcia się nimi w pierwszej kolejności. Dzięki temu problematyczne elementy aplikacji powinny doprowadzić do aktualizacji scenariuszy testowych co ma poprawić ich skuteczność. Testy eksploracyjne są ograniczone czasem w harmonogramie , który nie może zostać przekroczony. Dopuszcza się odstępstwo od tej reguły tylko w przypadku błędów o najwyższym priorytecie i za zgodą project managera.
 
 ### 4.4.2 Testy funkcjonalne
 
@@ -130,7 +130,7 @@ Testy akceptacyjne to ostatni z etap weryfikacji oprogramowania. Ich celem jest 
 
 ### 4.5 Harmonogram testów
 
-Testy eksploracyjne Etap ten nie ma ściśle określonej początkowej ramy. Ma on przebiegać wraz w kolejnymi iteracjami z użytkownikiem jak i rozwojem aplikacji. Testy te muszą zostać zakończone przed 8.05.2018 kiedy cały zespół testerski musi skupić się na testach funkcjonalnych i akceptacyjnych. Intuicja i doświadczenie testerów.
+Testy eksploracyjne - Etap ten nie ma ściśle określonej początkowej ramy. Ma on przebiegać wraz w kolejnymi iteracjami z użytkownikiem jak i rozwojem aplikacji. Testy te muszą zostać zakończone przed 8.05.2018 kiedy cały zespół testerski musi skupić się na testach funkcjonalnych i akceptacyjnych. Intuicja i doświadczenie testerów.
 
 Testy funkcjonalne 9-10.05.2018 Scenariusze testowe
 
