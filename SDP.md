@@ -95,9 +95,19 @@ Dodanie kreatora konferencji, gdzie z pomocą formularza właściciel licencji b
 
 Etap testowania w naszym projekcie ma na celu wykrycie i usunięcie błędów w aplikacji, oraz ocenić niezawodność oprogramowania, która zostanie przedstawiona na potrzeby wewnętrzne zespołu. Testy mają na celu zapewnienie niezbędnej funkcjonalności programu. Testy powinny być wykonywane zgodnie z procedurami. W sytuacji pojawienia się błędów w programie lub poprawnego zadziałania testowanego obiektu wszystkie występujące stany muszą zostać zapisane. Testy przeprowadzane są od początku powstania projektu, czyli od momentu powstawania pierwszych rozdziałów dokumentacji, powinny być one przeprowadzane zgodnie z przyjętym wcześniej harmonogramem. Stały nadzór i weryfikacja są wymagane w celu wczesnego wykrycia błędów i niepożądanych działań, które miałyby wpływ na końcowy efekt, jakim jest tworzony system, czyli powodzenie naszego przedsięwzięcia (projektu) w dużej mierze zależy od rzetelności przeprowadzonych testów oraz poprawek błędów, które dzięki tym testom zostały wykryte.
 
-Główne założenia procesu testowania, opierają się na wymaganiach funkcjonalnych oraz ich priorytetach (Must, Should, Could, Won’t). Wymagania podzielone zostały według użytkowników. Na tej podstawie zostaną stworzone scenariusze testowe zgodnie z metodologią behavior-driven development (BDD). Poniżej umieszczono wymagania funkcjonalne dla poszczególnych użytkowników: Uczestnik konferencji: zgłoszenie pracy na konferencję (M) możliwość uaktualnienia pracy po recenzji (S) Formularz (definiowany przez organizatora) dla recenzentów Recenzenci otrzymują do sprawdzenia artykuł zgodne z ich kwalifikacjami Recenzent wypełnia formularz recenzji dla danego artykułu (M) Recenzent może odmówić recenzji artykułu (M) Recenzent ma określony czas na sprawdzenia artykułu, gdy czas dobiega końca aplikacja wysyła powiadomienie mailem.(C)
+Główne założenia procesu testowania, opierają się na wymaganiach funkcjonalnych oraz ich priorytetach (Must, Should, Could, Won’t). Wymagania podzielone zostały według użytkowników. Na tej podstawie zostaną stworzone scenariusze testowe zgodnie z metodologią behavior-driven development (BDD). Poniżej umieszczono wymagania funkcjonalne dla poszczególnych użytkowników:
 
-Organizator: Dodaje maile uczestników własnoręcznie (M), z pliku CSV (C) lub dodawane są automatycznie przy rejestracji uczestników (C). Rozsyła maile do autorów i recenzentów (M) Aplikacja umożliwia stworzenie formularza rejestracji z: Wyborem hotelu (M) Wymaganiami co do posiłków (M) Imprezami dodatkowymi (M) Edytor: Wysyła zaproszenia do recenzentów (M) Gdy artykuł jest zaakceptowany autor kończy wypełniać formularz rejestracji (M). Aplikacja ma możliwość wydruku wypełnionego formularza (W).
+**Uczestnik konferencji:**
+
+zgłoszenie pracy na konferencję (M) możliwość uaktualnienia pracy po recenzji (S) Formularz (definiowany przez organizatora) dla recenzentów Recenzenci otrzymują do sprawdzenia artykuł zgodne z ich kwalifikacjami Recenzent wypełnia formularz recenzji dla danego artykułu (M) Recenzent może odmówić recenzji artykułu (M) Recenzent ma określony czas na sprawdzenia artykułu, gdy czas dobiega końca aplikacja wysyła powiadomienie mailem.(C)
+
+**Organizator:**
+
+Dodaje maile uczestników własnoręcznie (M), z pliku CSV (C) lub dodawane są automatycznie przy rejestracji uczestników (C). Rozsyła maile do autorów i recenzentów (M) Aplikacja umożliwia stworzenie formularza rejestracji z: Wyborem hotelu (M) Wymaganiami co do posiłków (M) Imprezami dodatkowymi (M)
+
+**Edytor:**
+
+Wysyła zaproszenia do recenzentów (M) Gdy artykuł jest zaakceptowany autor kończy wypełniać formularz rejestracji (M). Aplikacja ma możliwość wydruku wypełnionego formularza (W).
 
 Wymagania niefunkcjonalne (jakościowe) nie są przedmiotem testów.
 
@@ -122,7 +132,15 @@ Pierwszym poziomem weryfikacji aplikacji są testy eksploracyjne. Nie podlegają
 
 ### 4.4.2 Testy funkcjonalne
 
-Testy funkcjonalne projektu składają się z trzech oddzielnych kategorii. Testy funkcjonalności Test funkcjonalności skupia się na przypadkach, które mogą być użyte oraz biznesowej funkcjonalności. Celem tych testów jest weryfikacja danych, które są poprawnie przyjmowane, przetwarzane oraz uzyskiwane jako wynikowe. Testy cyklu biznesowego Test ten przeprowadza symulacje czynności, jakie będą wykonywane w programie, który tworzymy, przez użytkownika podczas pracy z tym systemem. Testy cyklu biznesowego Testowanie interfejsu użytkownika (UI) służy do zweryfikowania graficznej interakcji systemu z użytkownikiem. Celem tego testu jest sprawdzenie, czy (UI) zapewnia użytkownikowi właściwy dostęp do wszystkich funkcji systemu, oraz odpowiednią nawigację przez te funkcje. Dodatkowo dzięki testowi weryfikuje się czy wszystkie obiekty interfejsu są niezbędne i czy odpowiednie do wymogów klienta. Nie ocenia się efektów wizualnych.
+Testy funkcjonalne projektu składają się z trzech oddzielnych kategorii.
+
+Testy funkcjonalności
+
+Test funkcjonalności skupia się na przypadkach, które mogą być użyte oraz biznesowej funkcjonalności. Celem tych testów jest weryfikacja danych, które są poprawnie przyjmowane, przetwarzane oraz uzyskiwane jako wynikowe. Testy cyklu biznesowego Test ten przeprowadza symulacje czynności, jakie będą wykonywane w programie, który tworzymy, przez użytkownika podczas pracy z tym systemem.
+
+Testy cyklu biznesowego
+
+Testowanie interfejsu użytkownika (UI) służy do zweryfikowania graficznej interakcji systemu z użytkownikiem. Celem tego testu jest sprawdzenie, czy (UI) zapewnia użytkownikowi właściwy dostęp do wszystkich funkcji systemu, oraz odpowiednią nawigację przez te funkcje. Dodatkowo dzięki testowi weryfikuje się czy wszystkie obiekty interfejsu są niezbędne i czy odpowiednie do wymogów klienta. Nie ocenia się efektów wizualnych.
 
 ### 4.4.3 Testy akceptacyjne użytkownika (UAT)
 
